@@ -1,0 +1,254 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: linear-gradient(135deg, #080b19, #16112e, #101c38);
+    background-attachment: fixed;
+    color: #ffffff;
+    font-family: 'Segoe UI', sans-serif;
+    min-height: 100vh;
+}
+
+/* Futuristic Shopping Banner */
+
+.hero {
+    background:
+        linear-gradient(90deg, rgba(8, 11, 25, 0.85), rgba(8, 11, 25, 0.15)),
+        url('/shopping-bg.jpg');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    border-radius: 24px;
+    padding: 65px 35px;
+    min-height: 320px;
+    border: 1px solid #7857ff;
+    box-shadow: 0 0 30px rgba(120, 87, 255, 0.35);
+    margin-bottom: 30px;
+}
+
+/* Navigation Bar */
+
+.navbar {
+    background: linear-gradient(90deg, #11152e, #29154c) !important;
+    border-bottom: 1px solid #7857ff;
+}
+
+.navbar-brand,
+.nav-link {
+    color: white !important;
+}
+
+/* Product Cards */
+
+.card {
+    background: #171d35;
+    color: white;
+    border: 1px solid #343b65;
+    border-radius: 18px;
+    overflow: hidden;
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    border-color: #a855f7;
+    box-shadow: 0 0 25px rgba(168, 85, 247, 0.4);
+}
+
+/* Product Icons */
+
+.product-icon {
+    font-size: 64px;
+    text-align: center;
+    background: linear-gradient(135deg, #25204c, #17345b);
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 16px;
+}
+
+/* Buttons */
+
+.btn-success,
+.btn-primary {
+    background: linear-gradient(90deg, #7c3aed, #2563eb);
+    border: none;
+    color: white;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.btn-success:hover,
+.btn-primary:hover {
+    background: linear-gradient(90deg, #9333ea, #3b82f6);
+    box-shadow: 0 0 18px #7857ff;
+}
+
+/* Search and Input Fields */
+
+input,
+select,
+.form-control,
+.form-select {
+    background-color: #171d35;
+    color: white;
+    border: 1px solid #494477;
+    border-radius: 8px;
+    padding: 10px;
+}
+
+input::placeholder {
+    color: #a8aec9;
+}
+
+.form-control:focus,
+.form-select:focus {
+    background-color: #171d35;
+    color: white;
+    border-color: #a855f7;
+    box-shadow: 0 0 10px #7857ff;
+}
+
+.text-muted {
+    color: #b7bed8 !important;
+}
+
+.list-group-item {
+    background: #171d35;
+    color: white;
+    border-color: #343b65;
+}
+
+.table {
+    --bs-table-bg: #171d35;
+    --bs-table-color: #ffffff;
+    --bs-table-border-color: #343b65;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 768px) {
+    .hero {
+        padding: 35px 20px;
+        min-height: 250px;
+    }
+
+    .product-icon {
+        font-size: 48px;
+    }
+}
+.product-icon {
+    height: 220px;
+    padding: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.product-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border-radius: 12px;
+    transition: transform 0.4s ease;
+}
+
+.card:hover .product-photo {
+    transform: scale(1.08);
+}
+
+.form-control::placeholder {
+    color: #b7bed8 !important;
+    opacity: 1;
+}
+
+.btn-outline-secondary,
+.btn-outline-dark {
+    color: #ffffff;
+    border-color: #7857ff;
+}
+
+.btn-outline-secondary:hover,
+.btn-outline-dark:hover {
+    background: #7857ff;
+    color: white;
+}
+
+/* ==============================
+   PROFESSIONAL WEBSITE FOOTER
+================================= */
+
+.shop-footer {
+    background: #0b0f1e;
+    color: #a8b0c5;
+    padding: 60px 0 20px;
+    margin-top: 60px;
+    border-top: 1px solid rgba(139, 92, 246, 0.35);
+}
+
+.shop-footer .footer-brand {
+    color: #a78bfa;
+    font-size: 30px;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.shop-footer h5 {
+    color: #ffffff;
+    font-weight: 600;
+    margin-bottom: 22px;
+}
+
+.shop-footer p {
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 10px;
+}
+
+.shop-footer a,
+.shop-footer button {
+    display: block;
+    background: transparent;
+    border: none;
+    padding: 0;
+    color: #a8b0c5;
+    text-decoration: none;
+    font-size: 14px;
+    margin-bottom: 12px;
+    text-align: left;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.shop-footer a:hover,
+.shop-footer button:hover {
+    color: #a78bfa;
+    transform: translateX(5px);
+}
+
+.shop-footer hr {
+    border-color: #8b5cf6;
+    margin: 35px 0 20px;
+}
+
+.footer-bottom {
+    text-align: center;
+}
+
+.footer-bottom p {
+    font-size: 13px;
+    margin-bottom: 6px;
+}
+
+.footer-bottom span {
+    color: #a78bfa;
+    font-weight: 600;
+}
+
+@media (max-width: 768px) {
+    .shop-footer {
+        padding: 35px 0 20px;
+    }
+}

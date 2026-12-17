@@ -1,0 +1,61 @@
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Node.js dependencies
+node_modules/
+
+# Frontend build files
+dist/
+build/
+.vite/
+
+# Django local database
+db.sqlite3
+db.sqlite3-journal
+
+# Database backups
+*.sql
+*.dump
+
+# Logs
+*.log
+logs/
+
+# Temporary and backup files
+*.bak
+*.tmp
+*.backup
+
+# Testing cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Images pending license verification
+/frontend/public/products/*.jpg
+/frontend/public/shopping-bg.jpg
+/download_images.py
+/frontend/public/products/image-credits.txt
